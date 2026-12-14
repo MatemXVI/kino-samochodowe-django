@@ -10,6 +10,8 @@ Projekt został wykonany w języku **Python** z wykorzystaniem frameworka **Djan
 
 # 📸 Zrzuty ekranu
 
+Uwaga!!! Zrzuty ekranu pokazują podstawy wygląd z proponowanym układem stron. Planowane jest poprawienie Layoutu strony we frontendzie, np. Bootstrap.
+
 ## Strona główna
 
 ![Strona główna](screenshots/home.png)
