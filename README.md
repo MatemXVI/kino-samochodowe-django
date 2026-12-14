@@ -14,10 +14,6 @@ Projekt został wykonany w języku **Python** z wykorzystaniem frameworka **Djan
 
 ![Strona główna](screenshots/home.png)
 
-## Repertuar
-
-![Repertuar](screenshots/repertuar.png)
-
 ## Informacje o filmie
 
 ![Informacje o filmie](screenshots/film.png)
@@ -30,9 +26,13 @@ Projekt został wykonany w języku **Python** z wykorzystaniem frameworka **Djan
 
 ![Bilet](screenshots/ticket.png)
 
-## Panel administratora
+## Lista seansów
 
-![Panel administratora](screenshots/admin.png)
+![Lista seansów](screenshots/list.png)
+
+## Rejestracja
+
+![Lista seansów](screenshots/register.png)
 
 ---
 
