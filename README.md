@@ -8,33 +8,31 @@ Projekt został wykonany w języku **Python** z wykorzystaniem frameworka **Djan
 
 ---
 
+# 📸 Zrzuty ekranu
+
 ## Strona główna
 
-![Strona główna](screenshots/strona_glowna.PNG)
+![Strona główna](screenshots/home.png)
 
-## Opis filmu
+## Repertuar
 
-![Opis filmu](screenshots/film.PNG)
+![Repertuar](screenshots/repertuar.png)
 
-## Lista seansów
+## Informacje o filmie
 
-![Lista seansów](screenshots/seanse.PNG)
+![Informacje o filmie](screenshots/film.png)
 
-## Logowanie
+## Wybór miejsca
 
-![Logowanie](screenshots/logowanie.PNG)
-
-## Rejestracja
-
-![Rejestracja](screenshots/rejestracja.PNG)
-
-## Rozkład miejsc
-
-![Rozkład miejsc](screenshots/bilety.PNG)
+![Wybór miejsca](screenshots/parking.png)
 
 ## Bilet
 
-![Bilet](screenshots/bilet.PNG)
+![Bilet](screenshots/ticket.png)
+
+## Panel administratora
+
+![Panel administratora](screenshots/admin.png)
 
 ---
 
